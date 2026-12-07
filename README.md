@@ -14,16 +14,18 @@ The `.nojekyll` file publishes these static files directly. After setup, changes
 
 | What to change | File |
 | --- | --- |
-| Biography, research, publications, name | [index.html](index.html) |
+| Biography and name | [index.html](index.html) |
+| Publications, preprints, and research projects | [research.html](research.html) |
+| Seminar slides and posters | [talks.html](talks.html), [presentations/](presentations/) |
 | Fun facts and photo gallery | [fun-facts.html](fun-facts.html) |
 | Colors, fonts, spacing | [styles.css](styles.css) |
 | CV download | [Baigang_Chen_CV.pdf](Baigang_Chen_CV.pdf) |
 | Profile photo | [portrait.jpg](portrait.jpg) |
 | Gallery photos | [photos/](photos/) |
 
-Open a text file, click the pencil icon, edit it, and commit the changes. The name, contact details, and research-interest sidebar appear in both HTML pages; update both when those details change.
+Open a text file, click the pencil icon, edit it, and commit the changes. The name, contact details, and research-interest sidebar appear in all HTML pages; update them all when those details change.
 
-To replace the CV, upload the new PDF with the same filename, then change the `?v=...` value in the CV link on both pages to a fresh value, such as the update date. The current PDF is the unmodified `CBG_cv (6).pdf` supplied on September 15, 2026.
+To replace the CV, upload the new PDF with the same filename, then change the `?v=...` value in the CV link on all pages to a fresh value, such as the update date. The current PDF is the unmodified `CBG_cv (6).pdf` supplied on September 15, 2026.
 
 To add photos, upload them into `photos/` and add the corresponding image and full-size link in `fun-facts.html`.
 
@@ -31,7 +33,7 @@ To add photos, upload them into `photos/` and add the corresponding image and fu
 
 The visible name and browser title can be edited in the HTML files. This repository’s name controls the `/website_baigang/` part of its Pages address. A repository named `Baigang0000.github.io` would use the account’s root Pages address instead.
 
-A custom domain such as `baigangchen.com` requires separate registration and renewal. If the public address changes, update the `og:url` metadata in both HTML pages. All local asset and navigation links are relative, so they work under a project path or a custom domain.
+A custom domain such as `baigangchen.com` requires separate registration and renewal. If the public address changes, update the `og:url` metadata in all HTML pages. All local asset and navigation links are relative, so they work under a project path or a custom domain.
 
 ## Local preview
 
